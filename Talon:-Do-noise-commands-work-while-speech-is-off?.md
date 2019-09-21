@@ -63,9 +63,9 @@ ctx = Context("noise")
 ctx.keymap({
     # TODO: download example sounds from https://noise.talonvoice.com
     #       into ~/.talon/example_noises/pop.mp3
-    #       or... ~/.talon/example_noises/pop.json # { name: "Pop", mp3_path: "path/to/pop.mp3" }
+    #       or... ~/.talon/example_noises/pop.json # { name: "Pop", desc: "...", path: "path/to/pop.mp3", ... }
     #       or... ~/.talon/contexts/noise/assets/...
-    # `curl --silent https://noise.talonvoice.com/noises | jq '[.sounds | .[] | { name, desc, path: ("http://noise.talonvoice.com" + .preview.path) }]'`
+    # `curl --silent https://noise.talonvoice.com/noises | jq '[.sounds | .[] | { name, desc, path: ("http://noise.talonvoice.com" + (.preview.path)) }] | .[] | .path | gsub( "\\?.*"; "")'`
     "pop": lambda _: (
         system("say The following popping sound is bound to mouse click"),
         system("play ~/.talon/example_noises/pop.mp3"),
