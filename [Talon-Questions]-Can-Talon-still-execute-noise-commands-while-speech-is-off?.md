@@ -1,4 +1,4 @@
-# Can Talon listen and execute noise commands while speech is off?
+# Can Talon still execute noise commands while speech is off?
 
 **TL;DR:** Yes! That's the default behavior. Try saying `talon sleep`, then [making a popping sound](https://www.youtube.com/watch?v=VMNsU7rrjRI) when your mouse is over something you want to click.
 
