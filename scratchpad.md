@@ -18,19 +18,19 @@ Q:
 A:
 > 
 
-Dylan Chong 11:30 PM
+Dylan Chong:
 Is there a way for tap.register to register only for a certain app?
 
-aegis:talon: 11:46 PM
+aegis:
 not at this time - but what are you trying to do? you can check which app is active inside the tap callback
 
-aegis:talon: 11:50 PM
+aegis:
 newapi has a whole hotkey subsystem that supports all the same context stuff. in the meantime, just check the active app in your tap.
 
-Dylan Chong 11:55 PM
+Dylan Chong:
 :thumbsup:  how can you do this outside a context?
 
-aegis:talon: 11:56 PM
+aegis:
 ```
 from talon import ui
 
