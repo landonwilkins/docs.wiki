@@ -2,7 +2,7 @@ Q:
 > How to test a voice command in the repl?
 
 A:
-> `engine.mimic("phrase here".split())` if you want to test a phrase at the repl as if you spoke it
+> `engine.mimic("phrase here".split())`
 
 ---
 
