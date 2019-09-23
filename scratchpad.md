@@ -1,8 +1,5 @@
 Q:
-
-> Do you have a basic example of what to type in the repl to test a voice command
-> something that notifies 'hi' when I say 'foo'
-
+> How to test a voice command in the repl?
 
 A:
 > `engine.mimic("phrase here".split())` if you want to test a phrase at the repl as if you spoke it
