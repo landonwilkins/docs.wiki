@@ -41,6 +41,15 @@ if ui.active_app().bundle == 'com.apple.TextEdit':
 ---
 
 Q:
+> Is it possible to change the volume threshold for noise recognition? If something like this is possible, I’m wondering if it would make hiss still usable even with a fan in the room, as long as I’m willing to hiss louder than usual, for instance
+
+A:
+> Not with the current noise input.
+> It might work if you turn your mic volume lower.
+
+---
+
+Q:
 
 A:
 
