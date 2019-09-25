@@ -27,8 +27,10 @@ ctx.keymap({
 })
 ```
 
-source: from aegis originally
+source: jsenecal (from aegis originally, see https://talonvoice.slack.com/archives/C9MHQ4AGP/p1568349057044200)
 
 Key points are the MyRep script which avoids repeating repetition commands, and that the repeat script does not subtract one from the number of repetitions. In my usage the repetition count is the number of additional repetitions desired, not the total count. That’s what allows me to repeat a few at a time until I get close.
 
 Feel free to merge this with other repetition scripts with other desirable functionality.
+
+Also you’ll need to fix the include to where you have utils stored.
