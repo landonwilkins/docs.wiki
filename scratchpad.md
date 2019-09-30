@@ -91,3 +91,8 @@ what is the recommended most complete resource available currently for learning 
 aegis:talon: 10:50 PM
 | is alternate. () is group of alternate
 [] is optional
+
+---
+
+Talon is designed so you can delete the entire .talon directory and restart talon and it will recreate everything but your user scripts
+
