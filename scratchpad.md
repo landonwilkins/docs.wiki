@@ -49,3 +49,45 @@ Q:
 
 A:
 
+---
+
+I'm wondering how to do stuff with undocumented APIs like the cron api
+specifically I'm interested in starting and stopping timers, I saw that talon.cron has a cancel method, but I'm not sure how to use it (I tried nothing :))
+
+aegis:talon: 5:04 PM
+job = cron.after('1s', func)
+cron.cancel(job)
+job = cron.interval('1s', func)
+cron.cancel(job)
+maddog 5:05 PM
+ahhh passing the job into cancel... thanks
+was there a way for me to figure this out on my own from python reflection/inspection? I tried using the repl to look at the cron object, but I didn't understand much (edited) 
+anonfunc 5:31 PM
+@maddog:
+>>> from inspect import signature
+>>> signature(cron.cancel)
+<Signature (job:talon.cron.Job) -> None>
+I've got a "stubs.py" in my repo which I use to dump .pyi files for the talon modules (stubbed out functions with just signature/type information so that PyCharm completes)
+
+---
+
+maddog Yesterday at 5:39 PM
+another question, has anyone made a reusable webview picker? like homophones but reusable from other scripts?
+
+2 replies
+
+anonfunc  11 hours ago
+I did a small extraction of the popup code from homophones because I thought I'd have more uses for it, but I didn't really run with it.
+
+maddog  11 hours ago
+maybe I'll take a whack at it, thanks
+
+---
+
+i see (), |, and [] notation in the help context. i’m guessing parentheses are required command qualifiers, [] = optional command qualifiers that improve interpretation
+
+is this correct?
+what is the recommended most complete resource available currently for learning the community command set?
+aegis:talon: 10:50 PM
+| is alternate. () is group of alternate
+[] is optional
