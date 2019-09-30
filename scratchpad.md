@@ -94,5 +94,11 @@ aegis:talon: 10:50 PM
 
 ---
 
-Talon is designed so you can delete the entire .talon directory and restart talon and it will recreate everything but your user scripts
+i just downloaded the community repo to my user folder and want to reset the rest of the user folder (remove all my changes over the last 2 years, setting it back to default)
+
+how can i do this?
+priggins 9:36 PM
+I think you want to just manually remove all unwanted scripts from the folder, putting them somewhere besides .talon/user. Taking everything out of user except the fresh community repo download is probably your best bet for a fresh start
+
+aegis: Talon is designed so you can delete the entire .talon directory and restart talon and it will recreate everything but your user scripts
 
