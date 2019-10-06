@@ -117,4 +117,22 @@ There’s a setting in system preferences, I think in accessibility -> dictation
 
 ---
 
+Paul J 7:44 PM
+My Talon stopped working on Windows, yet perfectly works in Mac. When I go through Parallels to windows the cursor moves back and forth, moving to the place where I am looking at just for a millisecond and then moving back to the place where it was. I tried to record that with OBS with 60fps but it doesn't capture the problem. Any ideas?:disappointed:
+aegis:talon: 7:50 PM
+Have you tried restarting everything?
+If the cursor moves back I don’t think talon’s doing that
+
+I’d guess something else on your computer is moving the cursor. Parallels could even be doing it
+Also you can capture that with a phone camera or something
+I stopped using parallels a long time ago. I’ve found VMware fusion generally more reliable. There are a few things you can look into...
+- The guest cursor mode. Sometimes there’s a “gaming mode” that captures the cursor differently.
+- Whether the guest is using USB tablet input
+- Whether it happens with a different guest, like another copy of Windows or an Ubuntu live CD. You could try one of the Internet Explorer VMs from Microsoft.
+- If you’ve installed or run any new software recently.
+- If parallels has had any updates recently.
+- Reinstalling the Guest Additions in your VM as those affect cursor movement
+
+---
+
 
