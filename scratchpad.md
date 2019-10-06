@@ -135,4 +135,10 @@ I stopped using parallels a long time ago. I’ve found VMware fusion generally 
 
 ---
 
+I recommend minimizing the number of single word commands you have
+“copy that” seems common
+
+---
+
+
 
