@@ -154,4 +154,28 @@ but chrome.py scopes to the browser not globally
 ---
 
 
+aegis:talon: 11:01 AM
+Pipeline is roughly:
+Audio comes in from mic
+We detect speech has started and stopped using a Voice Activity Detector
+We take the speech and run an acoustic model, or encoder on it, and a language/command model, or decoder, on that.
+The output of this is words that represent dictation and commands. We take the commands and execute them. Dictation is just a special command that types all of its words.
 
+At any point talon can tell the decoder to recognize a new command graph
+But right now that will take effect at the earliest at the next utterance (utterance is a group of audio where you pause, talk, then pause) (edited) 
+So if we want to do “dictate until over”, that looks like:
+Grammar 1:
+say <dgndictation> [over]
+Grammar 2:
+<dgndictation>
+over
+During the say, if [over] wasn’t detected, you need to swap the entire grammar out with one that has only dictation and over commands
+Then the over command swaps it back for the main grammar
+That sounds trivial in a special case, but is much harder in a general case
+There’s more than just the say command. There are dozens of commands that expect dictation. To do it like this you’d need to special case them all to swap to their own version of the specialized grammar
+To do this inside talon in a generalized case without replicating a bunch of specially made grammars is even harder
+As I basically need to unravel the entire command graph when you paused and generate an entirely original command graph that is every reachable state from your paused position
+With dragon, anyway. With wav2letter, who knows. Maybe we can add a simple mode that tries appending speech to the previous command graph until we hit a valid end state :)
+In that case say would type nothing until you said over (edited) 
+There’s another potential option, which is to special case “dictation like” commands, and build a whole subsystem for making them resumable
+I’ve thought about this a great deal and the easiest thing for now is to not implement it
