@@ -179,3 +179,13 @@ With dragon, anyway. With wav2letter, who knows. Maybe we can add a simple mode 
 In that case say would type nothing until you said over (edited) 
 There’s another potential option, which is to special case “dictation like” commands, and build a whole subsystem for making them resumable
 I’ve thought about this a great deal and the easiest thing for now is to not implement it
+
+---
+
+Do you have verbose debugging running?
+
+Jim 12:10 PM
+I don't think so
+aegis:talon: 12:10 PM
+Find debug.py and turn on all the flags
+Then tail the talon log and say period and look for the p.end line
