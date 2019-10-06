@@ -102,3 +102,19 @@ I think you want to just manually remove all unwanted scripts from the folder, p
 
 aegis: Talon is designed so you can delete the entire .talon directory and restart talon and it will recreate everything but your user scripts
 
+---
+
+Vinicius Santos 8:40 AM
+hi, I am starting to use
+
+talon, I would like to know if It is normal To get no sound output after launching talon
+
+
+aegis:talon: 9:46 AM
+No sound output means audio ducking is happening with the builtin engine
+
+There’s a setting in system preferences, I think in accessibility -> dictation
+
+---
+
+
