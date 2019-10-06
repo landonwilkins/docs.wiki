@@ -140,5 +140,18 @@ I recommend minimizing the number of single word commands you have
 
 ---
 
+community has apps/webpages.json which is loaded by chrome.py
+Example:
+{
+    "yahoo": "https://www.yahoo.com/",
+    "facebook": "https://www.facebook.com/"
+}
+which allows for:
+- new tab yahoo
+- new tab facebook
+but chrome.py scopes to the browser not globally
+
+---
+
 
 
